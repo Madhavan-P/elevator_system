@@ -1,0 +1,567 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Webtech - Elevator System</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="building">
+      <!-- Ground Floor -->
+      <div class="floor">
+        <div class="decoration decoration-ground">
+          <!-- src="https://i.pinimg.com/736x/db/9f/c8/db9fc8b9269cffd52f25b555d8758a3a.jpg" -->
+          <img
+            id="ground1"
+            src="https://i.pinimg.com/1200x/85/8a/c4/858ac4395fb412be19666a5202848523.jpg"
+            alt=""
+          />
+          <img
+            src="https://i.pinimg.com/1200x/e6/cf/f7/e6cff731314520e0ab3c91e9f34151fe.jpg"
+            alt=""
+            id="welcome"
+            class="ele1"
+          />
+          <!-- <img src="./assets/liftBorder.png" alt="" class="liftBorder" /> -->
+          <img src="./assets/welcome.gif" alt="" id="ground2" />
+          <div class="board">
+            <img
+              src="https://i.pinimg.com/1200x/c5/9d/f6/c59df6762e6ebb32283ef36254da6bd7.jpg"
+              alt=""
+              class="floor-text"
+            />
+            <img
+              src="https://i.pinimg.com/736x/67/f4/b6/67f4b6b9950e2e70706c2f2be603e813.jpg"
+              alt=""
+              class="floor-section"
+            />
+            <h1 class="floorNo">G</h1>
+            <h3 class="floorName">Sweets</h3>
+          </div>
+          <div class="liftBoder">
+            <img
+              src="https://i.pinimg.com/1200x/07/d4/f0/07d4f004668dee6dcb0b618761c2fa62.jpg"
+              alt=""
+              class="lift3"
+            />
+            <img src="./assets/borderLeft.png" alt="" class="lift4" />
+            <img src="./assets/borderRight.png" alt="" class="lift5" />
+          </div>
+          <div class="lift" id="f0Height">
+            <img
+              src="https://i.pinimg.com/736x/3c/b9/9b/3cb99b841f70af5057a9d87e67ade83b.jpg"
+              alt=""
+              class="lift1"
+              id="innerLift"
+            />
+            <div id="floor0">
+              <img
+                src="./assets/sweets_left.webp"
+                alt=""
+                class="lift2 left leftOpen"
+              />
+              <img
+                src="./assets/sweets_right.webp"
+                alt=""
+                class="lift2 right rightOpen"
+              />
+            </div>
+          </div>
+          <div class="liftButtonCon">
+            <div
+              class="up arrowcon"
+              id="gUp"
+              onclick="liftButtonClick(0, `up`, `floor0`, `gUp`)"
+            >
+              <!-- <div class="upArrowIndicator"> -->
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                height="30px"
+                width="30px"
+                fill="#fff"
+                class="arrow"
+              >
+                <path d="M7,14l5-5l5,5H7Z" />
+              </svg>
+              <!-- </div> -->
+            </div>
+            <div class="liftIndicator">
+              <h3 class="currentDirection">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                  height="24px"
+                  width="24px"
+                  fill="#000000"
+                >
+                  <path
+                    d="M7.4,18.4L6,17l6-6l6,6l-1.4,1.4L12,13.83L7.4,18.4Zm0-6L6,11l6-6l6,6l-1.4,1.4L12,7.82L7.4,12.4Z"
+                  />
+                </svg>
+              </h3>
+              <h3 class="currentFloor">G</h3>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- first floor -->
+      <div class="floor">
+        <div class="decoration decoration-ground">
+          <img id="first1" src="./assets/Ganesha.png" alt="" />
+          <img id="m1" src="./assets/marriage.png" alt="" />
+          <img
+            src="https://i.pinimg.com/736x/3a/9d/00/3a9d00ff01ae6b8800ad473aebf373e2.jpg"
+            alt=""
+            class="elepant"
+            id="first2"
+          />
+          <div class="board">
+            <img
+              src="https://i.pinimg.com/1200x/c5/9d/f6/c59df6762e6ebb32283ef36254da6bd7.jpg"
+              alt=""
+              class="floor-text"
+            />
+            <img
+              src="https://i.pinimg.com/736x/67/f4/b6/67f4b6b9950e2e70706c2f2be603e813.jpg"
+              alt=""
+              class="floor-section"
+            />
+            <h1 class="floorNo">1</h1>
+            <h3 class="floorName">Wedding</h3>
+          </div>
+          <div class="liftBoder">
+            <img
+              src="https://i.pinimg.com/1200x/07/d4/f0/07d4f004668dee6dcb0b618761c2fa62.jpg"
+              alt=""
+              class="lift3"
+            />
+            <img src="./assets/borderLeft.png" alt="" class="lift4" />
+            <img src="./assets/borderRight.png" alt="" class="lift5" />
+          </div>
+          <div class="lift" id="f1Height">
+            <!-- <img
+              src="https://i.pinimg.com/736x/3c/b9/9b/3cb99b841f70af5057a9d87e67ade83b.jpg"
+              alt=""
+              class="lift1"
+            /> -->
+            <img
+              src="./assets/wedding_hands_left.png"
+              alt=""
+              class="lift2 left leftOpen"
+            />
+            <img
+              src="./assets/wedding_hands_right.png"
+              alt=""
+              class="lift2 right rightOpen"
+            />
+          </div>
+          <div class="liftButtonCon">
+            <div
+              class="up arrowcon"
+              id="firstUp"
+              onclick="liftButtonClick(1, `up`, `floor1`, `firstUp`)"
+            >
+              <!-- <div class="upArrowIndicator"> -->
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                height="30px"
+                width="30px"
+                fill="#fff"
+                class="arrow"
+              >
+                <path d="M7,14l5-5l5,5H7Z" />
+              </svg>
+              <!-- </div> -->
+            </div>
+            <div class="liftIndicator">
+              <h3 class="currentDirection">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                  height="24px"
+                  width="24px"
+                  fill="#000000"
+                >
+                  <path
+                    d="M7.4,18.4L6,17l6-6l6,6l-1.4,1.4L12,13.83L7.4,18.4Zm0-6L6,11l6-6l6,6l-1.4,1.4L12,7.82L7.4,12.4Z"
+                  />
+                </svg>
+              </h3>
+              <h3 class="currentFloor">G</h3>
+            </div>
+            <div
+              class="down arrowcon"
+              id="firstDown"
+              onclick="liftButtonClick(1, `down`, `floor1`, `firstDown`)"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                height="24px"
+                width="24px"
+                fill="#fff"
+              >
+                <path d="M12,15L7,10H17l-5,5Z" />
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- floor 2 -->
+      <div class="floor">
+        <div class="decoration decoration-ground">
+          <img
+            id="second1"
+            src="https://i.pinimg.com/736x/ea/0f/bc/ea0fbc4e744ba8580bae524344de0bac.jpg"
+            alt=""
+          />
+          <img
+            src="https://i.pinimg.com/1200x/e6/cf/f7/e6cff731314520e0ab3c91e9f34151fe.jpg"
+            alt=""
+            class="ele1"
+          />
+          <img src="./assets/dress1.png" alt="" class="dress" />
+          <img src="assets/dress3.png" alt="" class="dress" id="d2" />
+          <div class="board">
+            <img
+              src="https://i.pinimg.com/1200x/c5/9d/f6/c59df6762e6ebb32283ef36254da6bd7.jpg"
+              alt=""
+              class="floor-text"
+            />
+            <img
+              src="https://i.pinimg.com/736x/67/f4/b6/67f4b6b9950e2e70706c2f2be603e813.jpg"
+              alt=""
+              class="floor-section"
+            />
+            <h1 class="floorNo">2</h1>
+            <h3 class="floorName">Clothing</h3>
+          </div>
+          <div class="liftBoder">
+            <img
+              src="https://i.pinimg.com/1200x/07/d4/f0/07d4f004668dee6dcb0b618761c2fa62.jpg"
+              alt=""
+              class="lift3"
+            />
+            <img src="./assets/borderLeft.png" alt="" class="lift4" />
+            <img src="./assets/borderRight.png" alt="" class="lift5" />
+          </div>
+          <div class="lift" id="f2Height">
+            <!-- <img
+              src="https://i.pinimg.com/736x/3c/b9/9b/3cb99b841f70af5057a9d87e67ade83b.jpg"
+              alt=""
+              class="lift1"
+            /> -->
+            <img
+              src="./assets/groundFloor_left.webp"
+              alt=""
+              class="lift2 left leftOpen"
+            />
+            <img
+              src="./assets/groundFloor_right.webp"
+              alt=""
+              class="lift2 right rightOpen"
+            />
+          </div>
+          <div class="liftButtonCon">
+            <div
+              class="up arrowcon"
+              id="secondUp"
+              onclick="liftButtonClick(2, `up`, `floor2`, `secondUp`)"
+            >
+              <!-- <div class="upArrowIndicator"> -->
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                height="30px"
+                width="30px"
+                fill="#fff"
+                class="arrow"
+              >
+                <path d="M7,14l5-5l5,5H7Z" />
+              </svg>
+              <!-- </div> -->
+            </div>
+            <div class="liftIndicator">
+              <h3 class="currentDirection">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                  height="24px"
+                  width="24px"
+                  fill="#000000"
+                >
+                  <path
+                    d="M7.4,18.4L6,17l6-6l6,6l-1.4,1.4L12,13.83L7.4,18.4Zm0-6L6,11l6-6l6,6l-1.4,1.4L12,7.82L7.4,12.4Z"
+                  />
+                </svg>
+              </h3>
+              <h3 class="currentFloor">G</h3>
+            </div>
+            <div
+              class="down arrowcon"
+              id="secondDown"
+              onclick="liftButtonClick(2, `down`, `floor2`, `secondDown`)"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                height="24px"
+                width="24px"
+                fill="#fff"
+              >
+                <path d="M12,15L7,10H17l-5,5Z" />
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- floor 3 -->
+      <div class="floor">
+        <div class="decoration decoration-ground">
+          <img
+            id="first3"
+            src="https://i.pinimg.com/736x/a9/af/ad/a9afaddcab31bf6e91928110ebbb3200.jpg"
+            alt=""
+          />
+          <img id="m2" src="./assets/lordPermal.png" alt="" />
+          <!-- <img
+            id="m2"
+            src="https://i.pinimg.com/736x/c6/1b/a5/c61ba57f9d75106ecbf1f7d40bc94ba1.jpg"
+            alt=""
+          /> -->
+          <img
+            id="bell"
+            src="https://i.pinimg.com/1200x/c0/8b/43/c08b430f0909adf321166f6c78e52571.jpg"
+            alt=""
+          />
+          <!-- <img
+            id="god"
+            src="./assets/perumal.png"
+            alt=""
+          /> -->
+          <div class="flowerRain">
+            <img src="./assets/flower1.png" alt="" id="img1" />
+            <img src="./assets/flower2.png" alt="" id="img2" />
+            <img src="./assets/flower3.png" alt="" id="img3" />
+            <img src="./assets/flower4.png" alt="" id="img4" />
+            <img src="./assets/flower5.png" alt="" id="img5" />
+            <img src="./assets/flower6.png" alt="" id="img6" />
+            <img src="./assets/flower7.png" alt="" id="img7" />
+          </div>
+          <div class="flowerRain1">
+            <img src="./assets/flower1.png" alt="" id="img11" />
+            <img src="./assets/flower2.png" alt="" id="img22" />
+            <img src="./assets/flower3.png" alt="" id="img33" />
+            <img src="./assets/flower4.png" alt="" id="img44" />
+            <img src="./assets/flower5.png" alt="" id="img55" />
+            <img src="./assets/flower6.png" alt="" id="img66" />
+            <img src="./assets/flower7.png" alt="" id="img77" />
+          </div>
+
+          <img
+            src="https://i.pinimg.com/736x/3a/9d/00/3a9d00ff01ae6b8800ad473aebf373e2.jpg"
+            alt=""
+            class="elepant"
+            id="first2"
+          />
+          <div class="board">
+            <img
+              src="https://i.pinimg.com/1200x/c5/9d/f6/c59df6762e6ebb32283ef36254da6bd7.jpg"
+              alt=""
+              class="floor-text"
+            />
+            <img
+              src="https://i.pinimg.com/736x/67/f4/b6/67f4b6b9950e2e70706c2f2be603e813.jpg"
+              alt=""
+              class="floor-section"
+            />
+            <h1 class="floorNo">3</h1>
+            <h3 class="floorName pooja">PoojaItem</h3>
+          </div>
+          <div class="liftBoder">
+            <img
+              src="https://i.pinimg.com/1200x/07/d4/f0/07d4f004668dee6dcb0b618761c2fa62.jpg"
+              alt=""
+              class="lift3"
+            />
+            <img src="./assets/borderLeft.png" alt="" class="lift4" />
+            <img src="./assets/borderRight.png" alt="" class="lift5" />
+          </div>
+          <div class="lift" id="f3Height">
+            <!-- <img
+              src="https://i.pinimg.com/736x/3c/b9/9b/3cb99b841f70af5057a9d87e67ade83b.jpg"
+              alt=""
+              class="lift1"
+            /> -->
+            <img
+              src="./assets/FLOOR3_LEFT.png"
+              alt=""
+              class="lift2 left leftOpen"
+            />
+            <img
+              src="./assets/FLOOR3_RIGHT.png"
+              alt=""
+              class="lift2 right rightOpen"
+            />
+          </div>
+          <div class="liftButtonCon">
+            <div
+              class="up arrowcon"
+              id="thirdUp"
+              onclick="liftButtonClick(3, `up`, `floor3`, `thirdUp`)"
+            >
+              <!-- <div class="upArrowIndicator"> -->
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                height="30px"
+                width="30px"
+                fill="#fff"
+                class="arrow"
+              >
+                <path d="M7,14l5-5l5,5H7Z" />
+              </svg>
+              <!-- </div> -->
+            </div>
+            <div class="liftIndicator">
+              <h3 class="currentDirection">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                  height="24px"
+                  width="24px"
+                  fill="#000000"
+                >
+                  <path
+                    d="M7.4,18.4L6,17l6-6l6,6l-1.4,1.4L12,13.83L7.4,18.4Zm0-6L6,11l6-6l6,6l-1.4,1.4L12,7.82L7.4,12.4Z"
+                  />
+                </svg>
+              </h3>
+              <h3 class="currentFloor">G</h3>
+            </div>
+            <div
+              class="down arrowcon"
+              id="thirdDown"
+              onclick="liftButtonClick(3, `down`, `floor3`, `thirdDown`)"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                height="24px"
+                width="24px"
+                fill="#fff"
+              >
+                <path d="M12,15L7,10H17l-5,5Z" />
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- floor 4 -->
+      <div class="floor">
+        <div class="decoration decoration-ground">
+          <img id="four1" src="./assets/giftBoder.jfif" alt="" />
+          <img id="four2" src="./assets/giftBorderRight.jfif" alt="" />
+          <img
+            src="https://i.pinimg.com/1200x/e6/cf/f7/e6cff731314520e0ab3c91e9f34151fe.jpg"
+            alt=""
+            class="ele1"
+          />
+
+          <img src="./assets/tedy.png" alt="" id="tedy" />
+          <div class="board">
+            <img
+              src="https://i.pinimg.com/1200x/c5/9d/f6/c59df6762e6ebb32283ef36254da6bd7.jpg"
+              alt=""
+              class="floor-text"
+            />
+            <img
+              src="https://i.pinimg.com/736x/67/f4/b6/67f4b6b9950e2e70706c2f2be603e813.jpg"
+              alt=""
+              class="floor-section"
+            />
+            <h1 class="floorNo">4</h1>
+            <h3 class="floorName">GIFTS</h3>
+          </div>
+          <div class="liftBoder">
+            <img
+              src="https://i.pinimg.com/1200x/07/d4/f0/07d4f004668dee6dcb0b618761c2fa62.jpg"
+              alt=""
+              class="lift3"
+            />
+            <img src="./assets/borderLeft.png" alt="" class="lift4" />
+            <img src="./assets/borderRight.png" alt="" class="lift5" />
+          </div>
+
+          <div class="lift" id="f4Height">
+            <!-- <img
+              src="https://i.pinimg.com/736x/3c/b9/9b/3cb99b841f70af5057a9d87e67ade83b.jpg"
+              alt=""
+              class="lift1"
+            /> -->
+            <img
+              src="./assets/giftLift_left.jpg"
+              alt=""
+              class="lift2 left leftOpen"
+            />
+            <img
+              src="./assets/giftLift_right.jpg"
+              alt=""
+              class="lift2 right rightOpen"
+            />
+          </div>
+          <div class="liftButtonCon">
+            <!-- <div class="up arrowcon" id="fourUp"
+              onclick="liftButtonClick(4, `up`, `floor4`, `fourUp`)">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                height="30px"
+                width="30px"
+                fill="#fff"
+                class="arrow"
+              >
+                <path d="M7,14l5-5l5,5H7Z" />
+              </svg>
+            </div> -->
+            <div class="liftIndicator">
+              <h3 class="currentDirection">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                  height="24px"
+                  width="24px"
+                  fill="#000000"
+                >
+                  <path
+                    d="M7.4,18.4L6,17l6-6l6,6l-1.4,1.4L12,13.83L7.4,18.4Zm0-6L6,11l6-6l6,6l-1.4,1.4L12,7.82L7.4,12.4Z"
+                  />
+                </svg>
+              </h3>
+              <h3 class="currentFloor">G</h3>
+            </div>
+            <div
+              class="down arrowcon"
+              id="fourDown"
+              onclick="liftButtonClick(4, `down`, `floor4`, `fourDown`)"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                height="24px"
+                width="24px"
+                fill="#fff"
+              >
+                <path d="M12,15L7,10H17l-5,5Z" />
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="./script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,467 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: roboto;
+}
+
+.building{
+    display: flex;
+    align-items: center;
+    flex-direction: column-reverse;
+}
+body{
+    /* background-color: black; */
+}
+.floor{
+    /* background-color: rgba(255, 255, 255, 0.86); */
+    height: 100vh;
+    width: 100%;
+    position: relative;
+    /* background: linear-gradient(135deg,
+                #F3EDE3,
+                #E8DDCC,
+                #D8C8AF); */
+                overflow: hidden;
+}
+
+.decoration{
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    top: 0;
+    left: 0;
+}
+
+.ele1{
+    height: 350px;
+    position: absolute;
+    bottom: 10px;
+    left: 150px;
+}
+
+.elepant{
+    height: 350px;
+}
+.liftBorder{
+    height: 760px;
+    position: absolute;
+    bottom: -35px;
+    left: 30.5%;
+    /* z-index: 5; */
+}
+
+
+#ground1{
+    position: absolute;
+    top: 5px;
+    left: 5px;
+    height: 600px;
+}
+
+
+#ground2{
+    position: absolute;
+    right: 40px;
+    bottom: 180px;
+    height: 300px;
+}
+
+#first2 {
+    position: absolute;
+    bottom: 10px;
+    right: 100px;
+}
+
+.board{
+    position: absolute;
+    top: -80px;
+    right: 20px;
+}
+
+.floor-text{
+    position: absolute;
+    top:90px;
+    right: 200px;
+    font-size: 2.5rem;
+    width:150px;
+    z-index: 2;
+}
+.floorNo{
+    position: absolute;
+        top: 125px;
+        right: 245px;
+        font-size: 3rem;
+        color: black;
+        z-index: 4;
+}
+.floorName{
+    position: absolute;
+        top: 140px;
+        right: 80px;
+        font-size: 2rem;
+        color: black;
+        z-index: 4;
+}
+.floor-section{
+    position: absolute;
+    top: 90px;
+    right: 30px;
+    font-size: 2.5rem;
+    width:230px;
+}
+
+.lift{
+    position: absolute;
+    top: 210px;
+    right: 40%;
+    width: 300px;
+    height: 550px;
+    border-radius: .5rem;
+    overflow: hidden;
+    border: .5rem solid rgb(215, 155, 3);
+    border-bottom: 0;
+}
+
+.lift1{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: relative;
+    z-index: 99;
+}
+
+.lift2{
+    height: 100%;
+    width: 50%;
+    background-color: red;
+    position: absolute;
+    top: 0;
+    object-fit: cover;
+    
+
+
+    transition: left 2s ease-in-out, right 2s ease-in-out;
+    
+}
+.liftBoder{
+    position: absolute;
+        top: -10px;
+        left: 24.8%;
+        width: 450px;
+        z-index: 0;
+}
+.lift3{
+    position: absolute;
+    top: -40px;
+    left: 35%;
+    width: 450px;
+    z-index: 0;
+}
+.lift4{
+    position: absolute;
+        top: 223px;
+        left: 8%;
+        width: 200px;
+        height: 545px;
+        z-index: 0;
+        object-fit: cover;
+}
+.lift5{
+    position: absolute;
+        top: 223px;
+            right: -62%;
+                width: 200px;
+            height: 545px;
+            z-index: 0;
+            object-fit: cover;
+}
+
+.left{
+    left: 0;
+    object-position: right;
+}
+.right{
+    right: 0px;
+    object-position: left;
+}
+
+
+
+
+.liftButtonCon{
+    padding: .3rem 0;
+    height: 180px;
+    width: 80px;
+    background-color: black;
+    position: absolute;
+    bottom: 230px;
+    right: 480px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-direction: column;
+}
+
+.arrowcon{
+    height: 30px;
+    width: 30px;
+    border: 2px solid white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 5px;
+    /* background-color: #FF2D03; */
+    
+    background-color: black;
+}
+
+.activeButton{
+    background-color: #4CBB17;
+}
+.activeButton>svg{
+    fill: black;
+}
+.upArrowIndicator{
+    height: 90%;
+    width: 90%;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 5px;
+}
+.arrow{
+    height: 40px;
+}
+
+.liftIndicator{
+    width: 50px;
+    height: 40px;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: .15rem;
+    /* padding: 0px 1.3rem; */
+}
+.currentDirection{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.currentDirection>svg{
+    height: 50px;
+    fill: red;
+}
+
+.currentFloor{
+    font-size: 1.5rem;
+}
+
+
+/*  floor 1 */
+#first1{
+    height: 400px;
+    position: absolute;
+    top: 6%;
+}
+
+#m1{
+    position: absolute;
+    height: 250px;
+    left: 50px;
+    bottom: 50px;
+}
+
+#second1 {
+    height: 600px;
+    position: absolute;
+    top: 0%;
+}
+
+.pooja{
+    right: 60px;
+}
+
+#first3{
+    height: 350px;
+        position: absolute;
+        top: 0%;
+}
+
+.dress{
+    height: 400px;
+    position: absolute;
+    bottom: 10%;
+    right: 13%;
+}
+
+#d2{
+    right: 2%;
+}
+#m2{
+    position: absolute;
+        height: 600px;
+        left: 50px;
+        bottom: -50px;
+}
+
+#bell{
+    height: 190px;
+    position: absolute;
+    top: 120px;
+    right:100px;
+}
+
+#god{
+height: 250px;
+    position: absolute;
+    top: 200px;
+    right: 100px;
+}
+
+.flowerRain{
+    height: 100%;
+    width: 300px;
+    position: relative;
+    /* background-color: yellow; */
+    margin-left: 5.5rem;
+    animation: rain 10s linear infinite;
+}
+.flowerRain>img{
+    height: 40px;
+    position: absolute;
+    top: 2rem;
+    left: 40%;
+}
+
+#img1{
+    top: 10%;
+    left: 30%;
+}
+#img2{
+    top: 20%;
+    left: 40%;
+}
+#img3{
+    left: 20%;
+}
+#img4{
+    top: 30%;
+    left: 20%;
+}
+#img5{
+    top: 30%;
+    left: 50%;
+}
+#img6{
+    top: 10%;
+    left: 60%;
+}
+#img7{
+    left: 60%;
+}
+
+.flowerRain1 {
+    height: 100%;
+    width: 300px;
+    position: relative;
+    /* background-color: yellow; */
+    margin-left: 5.5rem;
+    animation: rain 10s linear infinite;
+}
+
+.flowerRain1>img {
+    height: 40px;
+    position: absolute;
+    top: 2rem;
+    left: 40%;
+}
+
+#img11 {
+    top: 10%;
+    left: 30%;
+}
+
+#img22 {
+    top: 20%;
+    left: 40%;
+}
+
+#img33 {
+    left: 20%;
+}
+
+#img44 {
+    top: 30%;
+    left: 20%;
+}
+
+#img55 {
+    top: 30%;
+    left: 50%;
+}
+
+#img66 {
+    top: 10%;
+    left: 60%;
+}
+
+#img77 {
+    left: 60%;
+}
+
+@keyframes rain {
+    from {
+            transform: translateY(-100%);
+        }
+    
+        to {
+            transform: translateY(100vh);
+        }
+}
+
+#four1{
+    position: absolute;
+    top: 0;
+    left: -5%;
+    height: 400px;
+}
+
+#four2{
+    position: absolute;
+    top: 100px;
+    right: 3%;
+    height: 400px;
+}
+
+#giftLeft{
+    height: 200px;
+    position: absolute;
+    top: 420px;
+    left: -180px;
+}
+
+#giftRight{
+    height: 250px;
+        position: absolute;
+        top: 400px;
+    right: -500px;
+}
+#tedy{
+    position: absolute;
+    height: 450px;
+    right: 150px;
+    bottom:0px;
+}
+
+ /* ! functional styling */
+
+.floorOpen  .leftOpen {
+     left: -50%;
+ }
+
+.floorOpen .rightOpen {
+     right: -50%;
+ }
